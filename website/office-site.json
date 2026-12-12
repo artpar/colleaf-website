@@ -2,7 +2,7 @@
   "brand": "Colleaf",
   "product": "Colleaf Office Suite",
   "domain": "colleaf.com",
-  "description": "Colleaf is an independent, self-hosted office suite with built-in documents, spreadsheets, files, mail, contacts and scheduling. Control where your data lives, who can access it and how it is backed up.",
-  "headline": "An independent office suite for professional work.",
-  "intro": "We’re building a complete office suite so your professional work doesn’t depend on a Microsoft or Google account."
+  "description": "A local-first office suite for documents, spreadsheets, files, forms, mail, contacts and scheduling. Run your own workspace and choose what you share.",
+  "headline": "An office suite you run yourself.",
+  "intro": "Write documents, work with spreadsheets and files, collect form responses, and manage correspondence and appointments in one workspace."
 }

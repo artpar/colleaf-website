@@ -10,8 +10,15 @@
     "file": "workspace.html",
     "template": "pages/workspace.html",
     "title": "Workspace \u2014 {{brand}}",
-    "description": "Built-in document and spreadsheet editors, project files and previews in your own workspace.",
+    "description": "Work with native documents and spreadsheets, exchange Word and PDF files, and preview uploaded files in Drive.",
     "nav": "workspace"
+  },
+  {
+    "file": "forms.html",
+    "template": "pages/forms.html",
+    "title": "Forms & sharing \u2014 {{brand}}",
+    "description": "Build intake forms, review private responses and control published links to selected work.",
+    "nav": "forms"
   },
   {
     "file": "communication.html",
@@ -31,7 +38,7 @@
     "file": "deployment.html",
     "template": "pages/deployment.html",
     "title": "How it runs \u2014 {{brand}}",
-    "description": "Run the suite on your computer or server. Choose storage, updates, backups and network access.",
+    "description": "Run the desktop preview locally and learn what backups, guest links, mail and connected clients require.",
     "nav": "deployment"
   },
   {

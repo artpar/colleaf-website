@@ -3,11 +3,18 @@
 This is a standalone, static product website. Branding is supplied by
 `office-site.json`; the application and its runtime data are not deployed.
 
-The homepage introduces the complete suite through its actual workspace and
-three visual routes into the apps. Detailed capabilities and screenshots live
-on Workspace, Mail & contacts, and Calendar & booking pages. How it runs explains
-deployment choices. Downloads links to the versioned, verified release assets
-in the public website repository; the application repository stays private.
+The homepage leads to Workspace, Forms & sharing, Mail & contacts, and
+Calendar & booking. The product tour describes the current local development
+build. How it runs explains the local installation and what it takes to make
+links and services reachable. Downloads links to the verified release assets
+in the public website repository. The application repository stays private.
+
+The December 2026 refresh covers the updated shared header and property
+editors, phone layout, native Docs and Sheets, Word/PDF exchange and file
+readers, Forms and private responses, published links, Mail search and
+recipients, calendar properties, and Booking settings and guest pages. The
+optional Agent panel is described at the level of requests, configuration and
+history. Product pages identify the build shown near the top of the page.
 
 `office-downloads.json` records the release version and exact asset filenames.
 Publish and verify those assets before deploying the corresponding page update.
@@ -17,10 +24,10 @@ notices archive. Update the component versions in `office-downloads.json` from
 the actual release inventory when publishing a new version; the legal page is
 not a blanket compliance certification for the whole product.
 
-`office-pages.json` registers the seven pages and their metadata. The shared
+`office-pages.json` registers the eight pages and their metadata. The shared
 `layout.template.html` owns navigation and the footer; `index.template.html`
 and `pages/` contain the page bodies. The build emits flat HTML URLs, active
-navigation, page-specific canonical metadata and a seven-page sitemap. All
+navigation, page-specific canonical metadata and a sitemap. All
 content and navigation work without JavaScript.
 
 Build with Node 22 or newer (no dependencies required):
@@ -34,18 +41,14 @@ The build writes only to ignored `website/dist/`. It includes the page, local
 assets, canonical URL, sitemap, robots file and domain metadata. There are no
 analytics, signup forms, external fonts or runtime services.
 
-The 12 product screens were captured from the actual `release/Office` application
-on 23 November 2026, using an isolated local workspace and a fictional Studio North
-/ Ember Studio project. They show a formatted proposal, a calculated project budget,
-project files and previews, client correspondence, contacts, calendar events,
-appointment rules and the real guest booking page. These are application renders,
-not HTML replicas or generated illustrations. No customer workspace data is used.
+The product screens were captured on 12 December 2026 from the current
+application UI running against an isolated local workspace. The fictional Ember
+Studio project supplies documents, budget figures, correspondence, contacts,
+events, an intake form and a guest appointment page. Captures use the app's
+actual colors and include Home at a narrow browser width.
 
-`office-screens.json` records each image's label, description and dimensions.
-Captures are cropped to exclude a third-party browser extension at the right edge;
-product content is not composited or retouched. Grayscale is applied through CSS.
-Every image has a full-size viewer; below-the-fold images load lazily. Together,
-the source PNGs total less than 1 MiB.
+`office-screens.json` records each image's label, alternative text and dimensions.
+Every image has a full-size viewer and below-the-fold images load lazily.
 
 ## Hosting
 

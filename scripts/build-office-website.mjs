@@ -48,17 +48,21 @@ for (const file of ['office.css', 'office.svg', ...screens.map(screen => screen.
   if (extension === '.png') {
     const screen = screens.find(screen => screen.file === file);
     const title = escape(`${config.product} — ${screen.label}`);
-    const viewer = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title><style>body{margin:0;background:#f3f3f3;font:14px system-ui;color:#444}p{margin:12px 20px}img{display:block;max-width:none;margin:0 auto;filter:grayscale(1)}</style></head><body><p>${escape(screen.label)} · Actual product with fictional project data</p><img src="./${versionedFile}" width="${screen.width}" height="${screen.height}" alt="${escape(screen.alt)}"></body></html>`;
+    const viewer = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title><style>body{margin:0;background:#f3f3f3;font:14px system-ui;color:#444}main{padding:16px;overflow:auto}header{padding:12px 16px}img{display:block;max-width:none;margin:0 auto}</style></head><body><header><a href="./index.html">${escape(config.brand)}</a> / ${escape(screen.label)} · Development build with fictional project data</header><main><img src="./${versionedFile}" width="${screen.width}" height="${screen.height}" alt="${escape(screen.alt)}"></main></body></html>`;
     await writeFile(path.join(output, `${path.basename(file, extension)}.html`), viewer);
   }
 }
 const layout = await readFile(path.join(source, 'layout.template.html'), 'utf8');
-const navItems = [['workspace', 'Workspace'], ['communication', 'Mail & contacts'], ['scheduling', 'Calendar & booking'], ['deployment', 'How it runs'], ['downloads', 'Downloads']];
+const navItems = [['workspace', 'Workspace'], ['forms', 'Forms & sharing'], ['communication', 'Mail & contacts'], ['scheduling', 'Calendar & booking'], ['deployment', 'How it runs'], ['downloads', 'Downloads']];
+const developmentPages = new Set(['home', 'workspace', 'forms', 'communication', 'scheduling']);
 for (const page of pages) {
   const content = interpolate(await readFile(path.join(source, page.template), 'utf8'), data);
   const navigation = navItems.map(([key, label]) => `<a href="./${key}.html"${page.nav === key ? ' aria-current="page"' : ''}>${escape(label)}</a>`).join('');
   const pageUrl = `https://${config.domain}/${page.file === 'index.html' ? '' : page.file}`;
-  let html = interpolate(layout.replace('{{content}}', () => content).replace('{{navigation}}', () => navigation), {
+  const buildNote = developmentPages.has(page.nav)
+    ? `<aside class="build-note wrap" aria-label="Version information">Product tour of a newer development build. <a href="./downloads.html">Public download / Desktop Preview ${escape(release.version)}</a></aside>`
+    : '';
+  let html = interpolate(layout.replace('{{content}}', () => content).replace('{{navigation}}', () => navigation).replace('{{build_note}}', () => buildNote), {
     ...config, page_title: metadataText(page.title), page_description: metadataText(page.description), page_url: pageUrl,
   });
   for (const [file, versionedFile] of assets) html = html.replaceAll(`./${file}`, `./${versionedFile}`);

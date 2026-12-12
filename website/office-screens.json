@@ -2,85 +2,106 @@
   {
     "file": "office-home.png",
     "label": "Home workspace",
-    "alt": "Recent proposal and budget files, client mail, the daily agenda and a consultation link.",
+    "alt": "Colleaf Home with recent work, the inbox and today’s agenda.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-docs.png",
     "label": "Document editor",
-    "alt": "A formatted project proposal with scope, delivery dates and project terms.",
+    "alt": "The Docs editor with a launch proposal for the fictional Ember Studio project.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-sheets.png",
     "label": "Spreadsheet editor",
-    "alt": "A project budget with calculated costs, spending, remaining balances and a payment schedule.",
+    "alt": "A project budget workbook with estimates, actual costs and formula-driven totals.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-drive.png",
-    "label": "Drive preview",
-    "alt": "Project documents, a budget, meeting notes and a content checklist with an inline text preview.",
+    "label": "Drive file browser",
+    "alt": "Drive lists the project’s native documents, workbook and uploaded files.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-inbox.png",
     "label": "Mail inbox",
-    "alt": "Client and supplier correspondence about an active studio launch.",
+    "alt": "The inbox lists messages from fictional clients and suppliers about a studio launch.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-mail.png",
     "label": "Message reader",
-    "alt": "A client message confirming the scope and the dates needed for a project launch.",
+    "alt": "A message from a fictional client confirming the launch scope and review dates.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-contacts.png",
     "label": "Contact preview",
-    "alt": "A project contact list with organizations, email addresses and telephone numbers, alongside a client preview.",
+    "alt": "A list of project contacts beside the preview for Maya Chen.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-calendar.png",
     "label": "Weekly calendar",
-    "alt": "A working week of discovery meetings, design time, content reviews and project planning.",
+    "alt": "A week of meetings, reviews and focused work for the studio launch.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-event.png",
     "label": "Event details",
-    "alt": "A client discovery meeting with its description, time, location and attachment controls.",
+    "alt": "A launch kickoff event with time, calendar, location and description visible.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-booking.png",
-    "label": "Weekly availability",
-    "alt": "A consultation schedule with weekday availability and a calendar checked for conflicts.",
+    "label": "Appointment settings",
+    "alt": "Settings for a 30-minute studio discovery call, with weekly availability.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-booking-rules.png",
     "label": "Appointment rules",
-    "alt": "Consultation buffers, advance notice, booking horizon and capacity settings.",
+    "alt": "Expanded booking rules for buffers, advance notice, booking horizon and capacity.",
     "width": 1380,
     "height": 900
   },
   {
     "file": "office-guest.png",
     "label": "Guest booking page",
-    "alt": "A guest-facing consultation page with a date, time zone and available appointment times.",
+    "alt": "A guest booking page for a studio discovery call with date and time controls.",
     "width": 1380,
     "height": 900
+  },
+  {
+    "file": "office-forms.png",
+    "label": "Form builder",
+    "alt": "Colleaf Forms with the Ember Studio intake questionnaire and question editing controls.",
+    "width": 1380,
+    "height": 900
+  },
+  {
+    "file": "office-share.png",
+    "label": "Form sharing",
+    "alt": "The Share dialog for the intake form, with Access and Published link tabs.",
+    "width": 1380,
+    "height": 900
+  },
+  {
+    "file": "office-phone.png",
+    "label": "Home on a phone",
+    "alt": "Home in a narrow browser window with the Apps control and recent work in view.",
+    "width": 390,
+    "height": 844
   }
 ]
