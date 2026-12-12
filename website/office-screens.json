@@ -84,6 +84,20 @@
     "height": 900
   },
   {
+    "file": "office-agent.png",
+    "label": "Agent with attached context",
+    "alt": "The Agent panel beside a document, with an attached text snapshot and a draft request.",
+    "width": 1380,
+    "height": 900
+  },
+  {
+    "file": "office-agent-access.png",
+    "label": "Agent request and access settings",
+    "alt": "Agent request settings with selected apps, an unchecked create and update option, and execution limits.",
+    "width": 1380,
+    "height": 900
+  },
+  {
     "file": "office-forms.png",
     "label": "Form builder",
     "alt": "Colleaf Forms with the Ember Studio intake questionnaire and question editing controls.",

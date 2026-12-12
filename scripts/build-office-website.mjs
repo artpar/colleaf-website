@@ -53,8 +53,8 @@ for (const file of ['office.css', 'office.svg', ...screens.map(screen => screen.
   }
 }
 const layout = await readFile(path.join(source, 'layout.template.html'), 'utf8');
-const navItems = [['workspace', 'Workspace'], ['forms', 'Forms & sharing'], ['communication', 'Mail & contacts'], ['scheduling', 'Calendar & booking'], ['deployment', 'How it runs'], ['downloads', 'Downloads']];
-const developmentPages = new Set(['home', 'workspace', 'forms', 'communication', 'scheduling']);
+const navItems = [['workspace', 'Workspace'], ['agent', 'Agent'], ['forms', 'Forms & sharing'], ['communication', 'Mail & contacts'], ['scheduling', 'Calendar & booking'], ['deployment', 'How it runs'], ['downloads', 'Downloads']];
+const developmentPages = new Set(['home', 'workspace', 'agent', 'forms', 'communication', 'scheduling']);
 for (const page of pages) {
   const content = interpolate(await readFile(path.join(source, page.template), 'utf8'), data);
   const navigation = navItems.map(([key, label]) => `<a href="./${key}.html"${page.nav === key ? ' aria-current="page"' : ''}>${escape(label)}</a>`).join('');

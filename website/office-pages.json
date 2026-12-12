@@ -14,6 +14,13 @@
     "nav": "workspace"
   },
   {
+    "file": "agent.html",
+    "template": "pages/agent.html",
+    "title": "Agent — {{brand}}",
+    "description": "Use the optional AI agent in {{brand}}. Inspect attached context, choose app access, set execution limits and review request history.",
+    "nav": "agent"
+  },
+  {
     "file": "forms.html",
     "template": "pages/forms.html",
     "title": "Forms & sharing \u2014 {{brand}}",

@@ -3,7 +3,7 @@
 This is a standalone, static product website. Branding is supplied by
 `office-site.json`; the application and its runtime data are not deployed.
 
-The homepage leads to Workspace, Forms & sharing, Mail & contacts, and
+The homepage leads to Workspace, Agent, Forms & sharing, Mail & contacts, and
 Calendar & booking. The product tour describes the current local development
 build. How it runs explains the local installation and what it takes to make
 links and services reachable. Downloads links to the verified release assets
@@ -13,8 +13,9 @@ The December 2026 refresh covers the updated shared header and property
 editors, phone layout, native Docs and Sheets, Word/PDF exchange and file
 readers, Forms and private responses, published links, Mail search and
 recipients, calendar properties, and Booking settings and guest pages. The
-optional Agent panel is described at the level of requests, configuration and
-history. Product pages identify the build shown near the top of the page.
+optional Agent panel has its own walkthrough for attached context, app access,
+execution limits and history. Product pages identify the build shown near the
+top of the page.
 
 `office-downloads.json` records the release version and exact asset filenames.
 Publish and verify those assets before deploying the corresponding page update.
@@ -24,7 +25,7 @@ notices archive. Update the component versions in `office-downloads.json` from
 the actual release inventory when publishing a new version; the legal page is
 not a blanket compliance certification for the whole product.
 
-`office-pages.json` registers the eight pages and their metadata. The shared
+`office-pages.json` registers the nine pages and their metadata. The shared
 `layout.template.html` owns navigation and the footer; `index.template.html`
 and `pages/` contain the page bodies. The build emits flat HTML URLs, active
 navigation, page-specific canonical metadata and a sitemap. All
